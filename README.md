@@ -2,6 +2,8 @@
 
 An unofficial portfolio concept by Tinapay for Konu's Mini Krunch solo cups and cereal jar. It is not affiliated with Konu, does not sell anything, and its prices are samples.
 
+**Live site:** [https://tinapaaay.github.io/mini-krunch/](https://tinapaaay.github.io/mini-krunch/)
+
 ## Pages
 
 - `index.html`: home page with the flavor aisle, best seller, solo cup details, Konu story, reach, cart and project note.
